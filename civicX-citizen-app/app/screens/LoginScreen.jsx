@@ -47,7 +47,7 @@ export default function LoginScreen({ navigation }) {
           style={styles.button}
           contentStyle={{ paddingVertical: 6 }}
       >
-        Login
+        Login to continue for happiness
       </Button>
 
       <Text

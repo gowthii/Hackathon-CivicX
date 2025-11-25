@@ -1,1 +1,1 @@
-export const BASE_URL = "http://10.95.203.167:3000";
+export const BASE_URL = "http://10.69.139.104:3000";
